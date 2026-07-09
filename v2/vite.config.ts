@@ -3,7 +3,7 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import tailwindcss from '@tailwindcss/vite'
 
 function githubContributionsDev(token: string): Plugin {
-  const LOGIN = 'rodnnnney'
+  const LOGIN = 'mradulsinghal'
   const query = `query($login:String!,$from:DateTime,$to:DateTime){user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount weekday}}}}}}`
   return {
     name: 'github-contributions-dev',

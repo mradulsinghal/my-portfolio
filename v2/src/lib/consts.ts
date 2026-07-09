@@ -80,3 +80,24 @@ export const reading = [
     href: "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
   },
 ] as const;
+
+export const projects = [
+  {
+    name: "Lumalytics",
+    cover: `${bucketURL}/projects/luma.png?v=2`,
+    description: "Analyzes and transforms data for Luma hosts to find insights in their events (try today!).",
+    link: "https://lumalytics.app",
+  },
+  {
+    name: "RizzKhalifa",
+    cover: `${bucketURL}/projects/rizz.png`,
+    description: "Meta Raybans that listen to your conversations and help you rizz in real-time.",
+    link: "https://devpost.com/software/irrizzistable-glasses",
+  },
+  {
+    name: "ACAC Mobile",
+    cover: `${bucketURL}/projects/acac.png`,
+    description: "Mobile app for university club that serves restaurant discounts to members",
+    link: "https://github.com/mradulsinghal/ACAC",
+  },
+] as const;

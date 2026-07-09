@@ -4,13 +4,13 @@
   import { blog, reading } from '../consts';
 </script>
 
-<Page title="Blog" showTime contentClass="flex flex-col gap-0">
+<Page title="Case Studies" showTime contentClass="flex flex-col gap-0">
   <div class="mb-8 border-b border-line"></div>
 
   <div class="flex flex-col">
     {#each blog as post (post.slug)}
       <a
-        href="/blog/{post.slug}"
+        href="/case-studies/{post.slug}"
         class="group grid grid-cols-[5rem_1fr] gap-6 py-6 transition-colors hover:bg-line/20"
       >
         <Text type="label" size="xs" color="muted" class="pt-1"

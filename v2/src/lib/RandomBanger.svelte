@@ -467,7 +467,7 @@
       document.title =
         current && playing
           ? `▶ ${current.title} — ${current.artist}`
-          : "rodney shen";
+          : "mradul singhal";
     if (hasMediaSession())
       navigator.mediaSession.playbackState = playing ? "playing" : "paused";
   });

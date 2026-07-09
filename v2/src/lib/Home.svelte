@@ -14,9 +14,9 @@
   let shakeAmp = $state(14); // shake amplitude in px
 
   const LINKS = [
-    { label: "x (twitter)", href: "https://x.com/992rodney" },
-    { label: "github", href: "https://github.com/rodnnnney" },
-    { label: "linkedin", href: "https://www.linkedin.com/in/rodneyshenn" },
+    { label: "x (twitter)", href: "https://x.com/Mradulx" },
+    { label: "github", href: "https://github.com/mradulsinghal" },
+    { label: "linkedin", href: "https://www.linkedin.com/in/mradulsinghal04/" },
   ];
 
   // Last push date of the site's repo (dd/mm/yy), cached across remounts.
@@ -24,7 +24,7 @@
   onMount(async () => {
     if (lastPushed) return;
     try {
-      const res = await fetch("https://api.github.com/repos/rodnnnney/sitev1");
+      const res = await fetch("https://api.github.com/repos/mradulsinghal/Mradul-portfolio-");
       if (!res.ok) return;
       const { pushed_at } = (await res.json()) as { pushed_at: string };
       // pushed_at is "YYYY-MM-DD…"; parse the parts directly (no timezone drift).
@@ -34,9 +34,9 @@
   });
 </script>
 
-<Page title="rodney shen" showTime>
+<Page title="mradul singhal" showTime>
   <Text size="sm" color="black"
-    >Hey there, I'm Rodney, I'm originally from <span class="text-accent"
+    >Hey there, I'm Mradul, I'm originally from <span class="text-accent"
       >Chengdu/Ottawa</span
     >
     and now based out of <span class="text-accent">NYC</span>. Currently, I'm

@@ -33,17 +33,23 @@ function simulateBeat(
 // aria-hidden). These fixtures capture that shared shape per page.
 const PAGES: Record<string, string> = {
   '/ (Home)': `
-    <p>hi i am rodney building things on the internet</p>
-    <a href="/blog">read the blog</a>`,
+    <p>hi i am mradul building things on the internet</p>
+    <a href="/case-studies">read case studies</a>`,
+  '/projects (Projects)': `
+    <h1>projects</h1>
+    <p>open source projects and experiments</p>`,
   '/xyz (Showcase)': `
     <h2>showcase</h2>
     <p>a wall of projects and experiments</p>`,
-  '/blog (index)': `
-    <h1>blog</h1>
+  '/case-studies (index)': `
+    <h1>case studies</h1>
     <p>posts about basketball and startups</p>`,
-  '/blog/pace-factor (Pacing)': `
+  '/case-studies/pace-factor (Pacing)': `
     <h1>Pace Factor</h1>
     <p>drawing similarities between Ottawa and New York City</p>`,
+  '/claude-maxing (ClaudeMaxing)': `
+    <h1>claude maxing</h1>
+    <p>maximizing prompt efficiency and developer flows</p>`,
   '/not-found (404)': `
     <h1>not found</h1>
     <p>nothing lives at this address</p>`,

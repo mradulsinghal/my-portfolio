@@ -3,6 +3,8 @@
   import Home from "./lib/Home.svelte";
   import NotFound from "./lib/NotFound.svelte";
   import Showcase from "./lib/Showcase.svelte";
+  import Projects from "./lib/Projects.svelte";
+  import ClaudeMaxing from "./lib/ClaudeMaxing.svelte";
   import { Blog, Pacing } from "./lib/blog";
   import { Layout, Toaster } from "./lib/primitives";
   import RandomBanger from "./lib/RandomBanger.svelte";
@@ -59,12 +61,16 @@
   <Layout {path}>
     {#if path === "/"}
       <Home />
+    {:else if path === "/projects"}
+      <Projects />
     {:else if path === "/xyz"}
       <Showcase />
-    {:else if path === "/blog"}
+    {:else if path === "/case-studies"}
       <Blog />
-    {:else if path === "/blog/pace-factor"}
+    {:else if path === "/case-studies/pace-factor"}
       <Pacing />
+    {:else if path === "/claude-maxing"}
+      <ClaudeMaxing />
     {:else}
       <NotFound {path} />
     {/if}

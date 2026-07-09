@@ -14,16 +14,20 @@
   let { children, path } = $props<{ children?: Snippet; path: string }>();
 
   let homeLink: HTMLAnchorElement | null = $state(null);
-  let blogLink: HTMLAnchorElement | null = $state(null);
+  let projectsLink: HTMLAnchorElement | null = $state(null);
+  let caseStudiesLink: HTMLAnchorElement | null = $state(null);
+  let claudeMaxingLink: HTMLAnchorElement | null = $state(null);
   let componentsLink: HTMLAnchorElement | null = $state(null);
   let navEl: HTMLElement | null = $state(null);
   let indicatorStyle = $state("top: 0px; height: 0px;");
 
-  const isBlogPath = (p: string) => p === "/blog" || p.startsWith("/blog/");
+  const isProjectsPath = (p: string) => p === "/projects" || p.startsWith("/projects/");
+  const isCaseStudiesPath = (p: string) => p === "/case-studies" || p.startsWith("/case-studies/");
+  const isClaudeMaxingPath = (p: string) => p === "/claude-maxing" || p.startsWith("/claude-maxing/");
 
   const updateIndicator = () => {
     const activeLink =
-      path === "/" ? homeLink : isBlogPath(path) ? blogLink : componentsLink;
+      path === "/" ? homeLink : isProjectsPath(path) ? projectsLink : isCaseStudiesPath(path) ? caseStudiesLink : isClaudeMaxingPath(path) ? claudeMaxingLink : componentsLink;
     if (activeLink && navEl) {
       const linkRect = activeLink.getBoundingClientRect();
       const navRect = navEl.getBoundingClientRect();
@@ -35,7 +39,9 @@
     // Re-measure whenever the path or link refs change.
     path;
     homeLink;
-    blogLink;
+    projectsLink;
+    caseStudiesLink;
+    claudeMaxingLink;
     componentsLink;
     navEl;
     updateIndicator();
@@ -69,10 +75,10 @@
     <aside
       class="fixed top-0 left-[12.5%] z-10 h-screen w-[12.5%] border-r border-line px-4 py-20"
     >
-      <nav bind:this={navEl} class="relative flex flex-col gap-0 text-right">
+      <nav bind:this={navEl} class="relative flex flex-col items-start gap-0 text-left w-fit ml-auto">
         <!-- Animated active indicator -->
         <div
-          class="absolute -right-3 top-0 w-0.5 bg-accent transition-all duration-300 ease-out"
+          class="absolute -left-3 top-0 w-0.5 bg-accent transition-all duration-300 ease-out"
           style={indicatorStyle}
         ></div>
 
@@ -93,14 +99,42 @@
         <Text
           type="paragraph"
           size="sm"
-          color={isBlogPath(path) ? "accent" : "black"}
-          links={!isBlogPath(path)}
+          color={isProjectsPath(path) ? "accent" : "black"}
+          links={!isProjectsPath(path)}
           class="w-full"
         >
           <a
-            bind:this={blogLink}
-            href="/blog"
-            class={isBlogPath(path) ? "no-underline" : ""}>blog</a
+            bind:this={projectsLink}
+            href="/projects"
+            class={isProjectsPath(path) ? "no-underline" : ""}>projects</a
+          >
+        </Text>
+
+        <Text
+          type="paragraph"
+          size="sm"
+          color={isCaseStudiesPath(path) ? "accent" : "black"}
+          links={!isCaseStudiesPath(path)}
+          class="w-full"
+        >
+          <a
+            bind:this={caseStudiesLink}
+            href="/case-studies"
+            class={isCaseStudiesPath(path) ? "no-underline" : ""}>case studies</a
+          >
+        </Text>
+
+        <Text
+          type="paragraph"
+          size="sm"
+          color={isClaudeMaxingPath(path) ? "accent" : "black"}
+          links={!isClaudeMaxingPath(path)}
+          class="w-full"
+        >
+          <a
+            bind:this={claudeMaxingLink}
+            href="/claude-maxing"
+            class={isClaudeMaxingPath(path) ? "no-underline" : ""}>claude maxing</a
           >
         </Text>
 
@@ -139,11 +173,29 @@
         <Text
           type="paragraph"
           size="sm"
-          color={isBlogPath(path) ? "accent" : "black"}
-          links={!isBlogPath(path)}
+          color={isProjectsPath(path) ? "accent" : "black"}
+          links={!isProjectsPath(path)}
         >
-          <a href="/blog" class={isBlogPath(path) ? "no-underline" : ""}>blog</a
+          <a href="/projects" class={isProjectsPath(path) ? "no-underline" : ""}>projects</a>
+        </Text>
+
+        <Text
+          type="paragraph"
+          size="sm"
+          color={isCaseStudiesPath(path) ? "accent" : "black"}
+          links={!isCaseStudiesPath(path)}
+        >
+          <a href="/case-studies" class={isCaseStudiesPath(path) ? "no-underline" : ""}>case studies</a
           >
+        </Text>
+
+        <Text
+          type="paragraph"
+          size="sm"
+          color={isClaudeMaxingPath(path) ? "accent" : "black"}
+          links={!isClaudeMaxingPath(path)}
+        >
+          <a href="/claude-maxing" class={isClaudeMaxingPath(path) ? "no-underline" : ""}>claude maxing</a>
         </Text>
 
         {#if $debugStore}
