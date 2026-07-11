@@ -4,6 +4,7 @@
   import NotFound from "./lib/NotFound.svelte";
   import Showcase from "./lib/Showcase.svelte";
   import Projects from "./lib/Projects.svelte";
+  import Skills from "./lib/Skills.svelte";
   import ClaudeMaxing from "./lib/ClaudeMaxing.svelte";
   import { Blog, Pacing } from "./lib/blog";
   import { Layout, Toaster } from "./lib/primitives";
@@ -61,6 +62,8 @@
   <Layout {path}>
     {#if path === "/"}
       <Home />
+    {:else if path === "/skills"}
+      <Skills />
     {:else if path === "/projects"}
       <Projects />
     {:else if path === "/xyz"}
