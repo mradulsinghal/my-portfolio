@@ -109,7 +109,7 @@ export const experiences = [
     company: "OpinionKings",
     period: "Jul 2026 - Present · Dover, DE (Remote)",
     description: "Formulating product features and driving Go-To-Market (GTM) execution to scale operations and convert raw ideas into products, experiments, and growth.",
-    logo: "https://www.google.com/s2/favicons?sz=128&domain=opinionkings.com",
+    logo: "/logos/opinionkings.svg",
   },
   {
     title: "Product Builder",
@@ -117,7 +117,7 @@ export const experiences = [
     company: "InstaGopher",
     period: "Oct 2025 - Jun 2026 · Nassau, Bahamas (Remote)",
     description: "Managed core product features, optimized digital catalog systems, and improved operational delivery workflows for grocery and liquor services.",
-    logo: "https://www.google.com/s2/favicons?sz=128&domain=instagopher.com",
+    logo: "/logos/instagopher.svg",
   },
   {
     title: "Member",
@@ -125,7 +125,7 @@ export const experiences = [
     company: "Network School",
     period: "Feb 2026 - Mar 2026 · Johor Bahru, Malaysia (On-site)",
     description: "Collaborated with tech founders and builders at Balaji Srinivasan's educational pop-up city, exploring decentralized systems and community platforms.",
-    logo: "https://www.google.com/s2/favicons?sz=128&domain=network.school",
+    logo: "/logos/networkschool.svg",
   },
   {
     title: "Product Manager",
@@ -133,7 +133,7 @@ export const experiences = [
     company: "Predis.ai",
     period: "Mar 2025 - Sep 2025 · Pune, India (Remote)",
     description: "Wrote PRDs, designed feature specifications, and collaborated with engineering to launch AI-driven media generation features.",
-    logo: "https://www.google.com/s2/favicons?sz=128&domain=predis.ai",
+    logo: "/logos/predis.svg",
   },
   {
     title: "Product and Growth Manager",
@@ -141,7 +141,7 @@ export const experiences = [
     company: "Backrr",
     period: "Jun 2025 - Aug 2025 · Jaipur, India (On-site)",
     description: "Built product analytics dashboards, optimized user acquisition funnels, and defined product growth loops.",
-    logo: "https://www.google.com/s2/favicons?sz=128&domain=backrr.com",
+    logo: "/logos/backrr.svg",
   },
   {
     title: "Project Manager",
@@ -149,6 +149,6 @@ export const experiences = [
     company: "Siemens",
     period: "Apr 2025 - May 2025 · Bengaluru, India (Remote)",
     description: "Managed sprint planning, tracked timeline deliverables, and aligned engineering work across industrial automation projects.",
-    logo: "https://www.google.com/s2/favicons?sz=128&domain=siemens.com",
+    logo: "/logos/siemens.svg",
   },
 ] as const;
