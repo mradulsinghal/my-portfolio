@@ -36,17 +36,10 @@
 
 <Page title="mradul singhal" showTime>
   <Text size="sm" color="black"
-    >Hey there, I'm Mradul, I'm originally from <span class="text-accent"
-      >Chengdu/Ottawa</span
-    >
-    and now based out of <span class="text-accent">NYC</span>. Currently, I'm
-    putting school on <span class="text-accent">"pause"</span> (sorry mom) to
-    maximize shareholder value at
-    <span class="text-accent">TextQL</span>.<br /><br />
-
-    Previously, I went deep into the crypto rabbit hole, interned at a few cool
-    startups, founded the blockchain club at my school and even spoke at
-    <span class="text-accent">Consensus HK 2025</span>.
+    >Hey there, I'm Mradul.<br /><br />
+    Currently building Product & GTM at <span class="text-accent">OpinionKings</span>, where I spend most of my time turning messy ideas into products, experiments, and growth.<br /><br />
+    Previously, I hopped across startups like <span class="text-accent">InstaGopher</span>, <span class="text-accent">Predis.ai</span>, <span class="text-accent">Backrr</span>, and <span class="text-accent">Siemens</span>, working everywhere from Product and GTM to Design and Engineering. Turns out I enjoy wearing multiple hats more than having a single job title.<br /><br />
+    Outside work, I'm usually reverse-engineering products, experimenting with AI, or obsessing over how great companies get built.
   </Text>
 
   <ContributionGraph />
