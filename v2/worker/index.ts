@@ -10,8 +10,8 @@ interface Env {
 }
 
 const CONTRIBUTIONS_QUERY = `
-  query ($login: String!, $from: DateTime, $to: DateTime) {
-    user(login: $login) {
+  query ($from: DateTime, $to: DateTime) {
+    viewer {
       contributionsCollection(from: $from, to: $to) {
         contributionCalendar {
           totalContributions
@@ -70,7 +70,7 @@ async function handleContributions(
     },
     body: JSON.stringify({
       query: CONTRIBUTIONS_QUERY,
-      variables: { login, from, to },
+      variables: { from, to },
     }),
   });
 
@@ -80,7 +80,7 @@ async function handleContributions(
 
   const payload = (await ghRes.json()) as {
     data?: {
-      user?: {
+      viewer?: {
         contributionsCollection?: { contributionCalendar?: unknown };
       };
     };
@@ -88,7 +88,7 @@ async function handleContributions(
   };
 
   const calendar =
-    payload.data?.user?.contributionsCollection?.contributionCalendar;
+    payload.data?.viewer?.contributionsCollection?.contributionCalendar;
   if (!calendar) {
     return json({ error: "no contribution data", detail: payload.errors }, 502);
   }

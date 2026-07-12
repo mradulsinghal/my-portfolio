@@ -3,8 +3,7 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import tailwindcss from '@tailwindcss/vite'
 
 function githubContributionsDev(token: string): Plugin {
-  const LOGIN = 'mradulsinghal'
-  const query = `query($login:String!,$from:DateTime,$to:DateTime){user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount weekday}}}}}}`
+  const query = `query($from:DateTime,$to:DateTime){viewer{contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount weekday}}}}}}`
   return {
     name: 'github-contributions-dev',
     apply: 'serve',
@@ -28,7 +27,6 @@ function githubContributionsDev(token: string): Plugin {
             body: JSON.stringify({
               query,
               variables: {
-                login: LOGIN,
                 from: `${year}-01-01T00:00:00Z`,
                 to: `${year}-12-31T23:59:59Z`,
               },
@@ -36,7 +34,7 @@ function githubContributionsDev(token: string): Plugin {
           })
           if (!r.ok) return send(502, { error: `GitHub ${r.status}` })
           const data = (await r.json()) as any
-          const cal = data?.data?.user?.contributionsCollection?.contributionCalendar
+          const cal = data?.data?.viewer?.contributionsCollection?.contributionCalendar
           if (!cal) return send(502, { error: 'no data', detail: data?.errors ?? null })
           send(200, cal)
         } catch (e) {
