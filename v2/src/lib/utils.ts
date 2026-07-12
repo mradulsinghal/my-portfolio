@@ -5,6 +5,7 @@ export function isDebugEnabled(): boolean {
 
 const sectionLabels: Record<string, string> = {
   '/': 'Home',
+  '/experience': 'Experience',
   '/skills': 'Skills',
   '/projects': 'Projects',
   '/case-studies': 'Case Studies',

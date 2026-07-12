@@ -35,6 +35,9 @@ const PAGES: Record<string, string> = {
   '/ (Home)': `
     <p>hi i am mradul building things on the internet</p>
     <a href="/case-studies">read case studies</a>`,
+  '/experience (Experience)': `
+    <h1>experience</h1>
+    <p>previous roles, internships, and initiatives</p>`,
   '/skills (Skills)': `
     <h1>skills</h1>
     <p>technical capabilities, tools, and developer technologies</p>`,

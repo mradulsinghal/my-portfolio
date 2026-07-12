@@ -101,3 +101,38 @@ export const projects = [
     link: "https://github.com/mradulsinghal/ACAC",
   },
 ] as const;
+
+export const experiences = [
+  {
+    title: "Member of Technical Staff",
+    link: "https://textql.com/",
+    company: "TextQL",
+    period: "September 2025 - Present | NYC, NY",
+    description: "Enterprise data science agents",
+    logo: `${bucketURL}/comp/tql.jpg`,
+  },
+  {
+    title: "Software Engineer Intern",
+    link: "https://paytrie.com/",
+    company: "Paytrie",
+    period: "May 2025 - August 2025 | Toronto, ON",
+    description: "Mobile app team - Stablecoins",
+    logo: `${bucketURL}/comp/paytrie.png`,
+  },
+  {
+    title: "Software Engineer Intern",
+    link: "https://www.jackalprotocol.com/",
+    company: "Jackal Labs",
+    period: "Jan 2025 - May 2025 | Remote",
+    description: "Decentralized cloud storage",
+    logo: `${bucketURL}/comp/jackie.png`,
+  },
+  {
+    title: "Founder",
+    company: "Carleton Blockchain",
+    link: "https://www.carletonblockchain.ca/",
+    period: "Nov 2024 - September 2025 | Ottawa, ON",
+    description: "Grew from 0-200 members in ~1 semester, raised >$15,000, partnered with Coinbase",
+    logo: `${bucketURL}/comp/cu.png`,
+  },
+] as const;

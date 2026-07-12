@@ -14,6 +14,7 @@
   let { children, path } = $props<{ children?: Snippet; path: string }>();
 
   let homeLink: HTMLAnchorElement | null = $state(null);
+  let experienceLink: HTMLAnchorElement | null = $state(null);
   let skillsLink: HTMLAnchorElement | null = $state(null);
   let projectsLink: HTMLAnchorElement | null = $state(null);
   let caseStudiesLink: HTMLAnchorElement | null = $state(null);
@@ -22,6 +23,7 @@
   let navEl: HTMLElement | null = $state(null);
   let indicatorStyle = $state("top: 0px; height: 0px;");
 
+  const isExperiencePath = (p: string) => p === "/experience" || p.startsWith("/experience/");
   const isSkillsPath = (p: string) => p === "/skills" || p.startsWith("/skills/");
   const isProjectsPath = (p: string) => p === "/projects" || p.startsWith("/projects/");
   const isCaseStudiesPath = (p: string) => p === "/case-studies" || p.startsWith("/case-studies/");
@@ -29,7 +31,7 @@
 
   const updateIndicator = () => {
     const activeLink =
-      path === "/" ? homeLink : isSkillsPath(path) ? skillsLink : isProjectsPath(path) ? projectsLink : isCaseStudiesPath(path) ? caseStudiesLink : isClaudeMaxingPath(path) ? claudeMaxingLink : componentsLink;
+      path === "/" ? homeLink : isExperiencePath(path) ? experienceLink : isSkillsPath(path) ? skillsLink : isProjectsPath(path) ? projectsLink : isCaseStudiesPath(path) ? caseStudiesLink : isClaudeMaxingPath(path) ? claudeMaxingLink : componentsLink;
     if (activeLink && navEl) {
       const linkRect = activeLink.getBoundingClientRect();
       const navRect = navEl.getBoundingClientRect();
@@ -41,6 +43,7 @@
     // Re-measure whenever the path or link refs change.
     path;
     homeLink;
+    experienceLink;
     skillsLink;
     projectsLink;
     caseStudiesLink;
@@ -96,6 +99,20 @@
             bind:this={homeLink}
             href="/"
             class={path === "/" ? "no-underline" : ""}>home</a
+          >
+        </Text>
+
+        <Text
+          type="paragraph"
+          size="sm"
+          color={isExperiencePath(path) ? "accent" : "black"}
+          links={!isExperiencePath(path)}
+          class="w-full"
+        >
+          <a
+            bind:this={experienceLink}
+            href="/experience"
+            class={isExperiencePath(path) ? "no-underline" : ""}>experience</a
           >
         </Text>
 
@@ -185,6 +202,15 @@
           links={path !== "/"}
         >
           <a href="/" class={path === "/" ? "no-underline" : ""}>home</a>
+        </Text>
+
+        <Text
+          type="paragraph"
+          size="sm"
+          color={isExperiencePath(path) ? "accent" : "black"}
+          links={!isExperiencePath(path)}
+        >
+          <a href="/experience" class={isExperiencePath(path) ? "no-underline" : ""}>experience</a>
         </Text>
 
         <Text
