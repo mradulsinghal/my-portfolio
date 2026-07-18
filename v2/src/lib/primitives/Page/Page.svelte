@@ -50,7 +50,7 @@
     const parts = TIME_FMT.formatToParts(new Date());
     const part = (type: Intl.DateTimeFormatPartTypes) =>
       parts.find((p) => p.type === type)?.value ?? "";
-    timeString = `${part("hour")}:${part("minute")}:${part("second")} ${part("timeZoneName")}`;
+    timeString = `${part("hour")}:${part("minute")}:${part("second")} IST`;
   };
 
   onMount(() => {
