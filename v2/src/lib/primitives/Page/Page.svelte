@@ -1,6 +1,6 @@
 <script module lang="ts">
   const TIME_FMT = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
+    timeZone: "Asia/Kolkata",
     hour12: false,
     hour: "2-digit",
     minute: "2-digit",
