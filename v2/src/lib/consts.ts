@@ -152,3 +152,42 @@ export const experiences = [
     logo: "https://logos-world.net/wp-content/uploads/2020/11/Siemens-Logo.png",
   },
 ] as const;
+
+export const caseStudies = [
+  {
+    slug: "chatgpt-free-to-paid",
+    title: "ChatGPT: Free to Paid Conversion",
+    company: "OpenAI / ChatGPT",
+    description: "Product teardown on driving free-to-paid subscription conversion through value-gated features and upgrade nudges.",
+    driveUrl: "https://drive.google.com/file/d/1T6vASNOOBAAMUewSboRPd_cXCKh8e-9H/view?usp=sharing",
+    embedUrl: "https://drive.google.com/file/d/1T6vASNOOBAAMUewSboRPd_cXCKh8e-9H/preview",
+    logo: "https://www.google.com/s2/favicons?sz=128&domain=chatgpt.com",
+  },
+  {
+    slug: "notion-activation-onboarding",
+    title: "Notion: Activation & Onboarding",
+    company: "Notion",
+    description: "Improving new-user activation and reducing time-to-value with guided templates and workspace onboarding.",
+    driveUrl: "https://drive.google.com/file/d/1uoRvp5SJq9oLCifjdYeX5TqkXdVIusgo/view?usp=sharing",
+    embedUrl: "https://drive.google.com/file/d/1uoRvp5SJq9oLCifjdYeX5TqkXdVIusgo/preview",
+    logo: "https://www.google.com/s2/favicons?sz=128&domain=notion.so",
+  },
+  {
+    slug: "x-bookmarks-0-to-1",
+    title: "X Bookmarks: 0 to 1",
+    company: "X (Twitter)",
+    description: "Designing a 0-to-1 product experience for X Bookmarks to turn passive saves into searchable, organized knowledge.",
+    driveUrl: "https://drive.google.com/file/d/1pYhRHrVrs103xqAK2TMmMyeOQ1WMt7he/view?usp=sharing",
+    embedUrl: "https://drive.google.com/file/d/1pYhRHrVrs103xqAK2TMmMyeOQ1WMt7he/preview",
+    logo: "https://www.google.com/s2/favicons?sz=128&domain=x.com",
+  },
+  {
+    slug: "wise-retention-habit-loop",
+    title: "Wise: Retention & Habit Loop",
+    company: "Wise",
+    description: "Building long-term user retention and repeat cross-border usage through behavioral habit loops.",
+    driveUrl: "https://drive.google.com/file/d/1wozDj4bq8GSVyrhZ_vRWyF8_e4e30ktd/view?usp=sharing",
+    embedUrl: "https://drive.google.com/file/d/1wozDj4bq8GSVyrhZ_vRWyF8_e4e30ktd/preview",
+    logo: "https://www.google.com/s2/favicons?sz=128&domain=wise.com",
+  },
+] as const;
