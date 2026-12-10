@@ -45,7 +45,7 @@
 		"vitest": "^3.0.0"
 	},
 	"engines": {
-		"node": "22.x"
+		"node": ">=22"
 	},
 	"dependencies": {
 		"@melt-ui/svelte": "^0.86.6",
