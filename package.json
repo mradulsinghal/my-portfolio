@@ -12,6 +12,6 @@
 		"build:v2": "bun --filter v2 build"
 	},
 	"engines": {
-		"node": "22.x"
+		"node": ">=22"
 	}
 }
